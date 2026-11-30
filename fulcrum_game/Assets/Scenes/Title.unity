@@ -185,8 +185,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289453291
-  m_fontColor: {r: 0.9215687, g: 0.86274517, b: 0.67058825, a: 1}
+    rgba: 4278195765
+  m_fontColor: {r: 0.20784315, g: 0.08627451, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -706,7 +706,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8862745, g: 0.45490196, b: 0.26666668, a: 1}
+  m_Color: {r: 0.9215687, g: 0.86274517, b: 0.67058825, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -851,7 +851,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50c1a1044da98974a8f1a1362ab82179, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  gameSceneName: 
+  gameSceneName: Sprint 5 Build
 --- !u!1 &817231516
 GameObject:
   m_ObjectHideFlags: 0
@@ -1023,7 +1023,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -465.5889, y: 275.17676}
+  m_AnchoredPosition: {x: -448, y: 376.57}
   m_SizeDelta: {x: 312.6539, y: 326.8529}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &935982842
@@ -1048,8 +1048,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: '&'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
-  m_sharedMaterial: {fileID: 6575159602302841983, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
+  m_sharedMaterial: {fileID: 7528484186763736595, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1160,7 +1160,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -464, y: 418}
+  m_AnchoredPosition: {x: -448, y: 411}
   m_SizeDelta: {x: 857.8318, y: 174.9478}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1109394962
@@ -1408,8 +1408,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4289453291
-  m_fontColor: {r: 0.9215687, g: 0.86274517, b: 0.67058825, a: 1}
+    rgba: 4278195765
+  m_fontColor: {r: 0.20784315, g: 0.08627451, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1740,7 +1740,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.8862745, g: 0.45490196, b: 0.26666668, a: 1}
+  m_Color: {r: 0.9215687, g: 0.86274517, b: 0.67058825, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
