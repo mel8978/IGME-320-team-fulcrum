@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4173814066537878623
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.060558
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.060558
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.060558
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.754
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.516
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 16.18
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.34264046
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.93946666
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 139.924
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_Name
+      value: Goggles2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1232054583625001183, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -6.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6161709341699314090, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7701635790968624121, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      propertyPath: m_Intensity
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 9119259220617699050, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8139620146001110212}
+  m_SourcePrefab: {fileID: 100100000, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+--- !u!1 &3831776129179052302 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 952634c8799797348b5074a7d19b04a5, type: 3}
+  m_PrefabInstance: {fileID: 4173814066537878623}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8139620146001110212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3831776129179052302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 967fccc0af7ee004690e15af8e45cb21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Item
+  itemName: Goggles
+  quantity: 1
+  sprite: {fileID: 0}
+  itemDescription: Some nice protective goggles. It will make the wearer look a little dorky but that shouldn't get in the way of SCIENCE. Or maybe some flying.
+  itemLayer:
+    serializedVersion: 2
+    m_Bits: 8
+  npcLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  thisCamera: {fileID: 0}

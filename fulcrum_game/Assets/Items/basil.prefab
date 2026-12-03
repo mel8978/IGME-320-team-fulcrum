@@ -931,6 +931,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9a3d0d106007730419b249976afabd3b, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3512633269134468367}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 9a3d0d106007730419b249976afabd3b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 715505867053918696}
   m_SourcePrefab: {fileID: 100100000, guid: 9a3d0d106007730419b249976afabd3b, type: 3}
 --- !u!1 &4901730506669040809 stripped
 GameObject:
@@ -955,8 +958,30 @@ MonoBehaviour:
   itemDescription: Some freshly dried herbs. Can be used for medice or for cooking, whatever strikes your fancy!
   itemLayer:
     serializedVersion: 2
-    m_Bits: 72
+    m_Bits: 8
   npcLayer:
     serializedVersion: 2
     m_Bits: 64
   thisCamera: {fileID: 0}
+--- !u!64 &715505867053918696
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4901730506669040809}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 0}

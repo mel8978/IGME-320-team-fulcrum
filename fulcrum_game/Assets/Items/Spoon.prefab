@@ -108,8 +108,8 @@ MonoBehaviour:
   itemDescription: A simple spoon. What, not everything is special. Sometimes things are just going to be a spoon.
   itemLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
   npcLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   thisCamera: {fileID: 0}
