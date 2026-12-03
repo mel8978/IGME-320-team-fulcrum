@@ -11,10 +11,13 @@ enum ItemsEnum
     CLOTH = 0,
     BASIL = 1,
     GOGGLES = 2,
-    TOOLS = 3,
+    HAMMER = 3,
     LOCKET = 4,
     YARN = 5,
     CHEESE = 6,
+    PERFUME = 7,
+    SPOON = 8,
+    BOTTLE = 9
 }
 
 public class Dialogue : MonoBehaviour
@@ -113,19 +116,20 @@ public class Dialogue : MonoBehaviour
 
         if (characterTag == "Brunhilde")
         {
-            if(brunCount == 0)
-            {
-                lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of something for my tent!", "Perhaps someone around here has what I need, if you could find it." };
-            }
             //First item interactions
-            else if (!givenCloth)
+            if (!givenCloth)
             {
-                if(inv.FindItem("Red Cloth"))
+                if (brunCount == 0)
+                {
+                    lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of something for my tent!", "Perhaps someone around here has what I need, if you could find it." };
+                }
+                else if (inv.FindItem("Red Cloth"))
                 {
                     lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a pretty locket.</i>" };
                     givenCloth = true;
                     Item locket = items[((int)ItemsEnum.LOCKET)];
                     inv.AddItem(locket);
+                    brunCount = 0;
                 }
                 else if(inv.FindItem("Cheese"))
                 {
@@ -133,6 +137,7 @@ public class Dialogue : MonoBehaviour
                     givenCloth = true;
                     Item locket = items[((int)ItemsEnum.LOCKET)];
                     inv.AddItem(locket);
+                    brunCount = 0;
                 }
                 else
                 {
@@ -143,22 +148,26 @@ public class Dialogue : MonoBehaviour
             //Second Item Interactions
             else if (givenCloth)
             {
-                if (inv.FindItem("Red Cloth"))
+                if (brunCount == 0)
                 {
-                    lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a pretty locket.</i>" };
-                    givenCloth = true;
-                    Item locket = items[((int)ItemsEnum.LOCKET)];
-                    inv.AddItem(locket);
+                    //Ask for item
+                    lines = new[] { "" };
                 }
-                else if (inv.FindItem("Cheese"))
+                if (inv.FindItem("Dried Herbs"))
                 {
-                    lines = new[] { "Hmm... This'll do, I guess.", "Remind me not to ask you for anything though.", "<i>This does not help Brunhilde in any way, but she thinks it is cool.</i>", "You can have this, I guess.", "<i>Brunhilde gives you a pretty (cheap) locket. It seems she just wants to get back to her work.</i>" };
+                    //use <i></i> to italicize text - describe item given by character
+                    lines = new[] { "" };
                     givenCloth = true;
-                    Item locket = items[((int)ItemsEnum.LOCKET)];
-                    inv.AddItem(locket);
+                }
+                else if (inv.FindItem("Spoon"))
+                {
+                    //Only half satisfied - neutral trade
+                    lines = new[] { "" };
+                    givenCloth = true;
                 }
                 else
                 {
+                    //Wrong item
                     lines = new[] { "Wow! This is...", "Not what I asked for? I don't need this man, you can take it back.", "<i>Brunhilde seems extremely confused.</i>" };
                 }
             }
@@ -167,31 +176,88 @@ public class Dialogue : MonoBehaviour
         }
         else if (characterTag == "DragonRider")
         {
-            if(ryderCount == 0)
+            //First item - yarn
+            if(!givenYarn)
             {
-                lines = new[] { "Yo, I'm Ryder the Dragon!", "I need some yarn to fix my jacket. I heard one of the tents around here sells things of that sort..." };
+                
+                if (ryderCount == 0)
+                {
+                    lines = new[] { "Yo, I'm Ryder the Dragon!", "I need some yarn to fix my jacket. I heard one of the tents around here sells things of that sort..." };
+                }
+                if (inv.FindItem("Ball of Silk"))
+                {
+                    lines = new[] { "" };
+                    givenYarn = true;
+                    //I don't know what ryder gives
+                    //Item yarn = items[((int)ItemsEnum.YARN)];
+                    //inv.AddItem(yarn);
+                    ryderCount = 0;
+                }
+                //Can change
+                else if (inv.FindItem("Spoon"))
+                {
+                    lines = new[] { "" };
+                    givenYarn = true;
+                    //I don't know what ryder gives
+                    //Item yarn = items[((int)ItemsEnum.YARN)];
+                    //inv.AddItem(yarn);
+                    ryderCount = 0;
+                }
+                else
+                {
+                    lines = new[] { "Not what I wanted!!!!!" };
+                }
             }
-            else
+            //Second Item - Goggles
+            else if (givenYarn)
             {
-                lines = new[] { "Not talking!!!!", "Go away!!!!" };
+                if (ryderCount == 0)
+                {
+                    lines = new[] { "Yo, I'm Ryder the Dragon!", "I need some yarn to fix my jacket. I heard one of the tents around here sells things of that sort..." };
+                }
+                if (inv.FindItem("Goggles"))
+                {
+                    lines = new[] { "" };
+                    givenGoggles = true;
+                    //I don't know what ryder gives
+                    //Item yarn = items[((int)ItemsEnum.YARN)];
+                    //inv.AddItem(yarn);
+                    ryderCount = 0;
+                }
+                //Can change
+                else if (inv.FindItem("Hammer"))
+                {
+                    lines = new[] { "" };
+                    givenGoggles = true;
+                    //I don't know what ryder gives
+                    //Item yarn = items[((int)ItemsEnum.YARN)];
+                    //inv.AddItem(yarn);
+                    ryderCount = 0;
+                }
+                else
+                {
+                    lines = new[] { "Not what I wanted!!!!!" };
+                }
             }
             ryderCount++;
             nameLabel.text = "Ryder(Dragon)";
         }
         else if (characterTag == "Widowna")
         {
-            if (widowCount == 0)
+            //Item 1 - Locket
+            if (!givenLocket)
             {
-                lines = new[] { "You look like you know what a lady wants. I知 desperate to expand my Jewelry collection, and would love a new vintage centerpiece.", "If you find one for me, I promise I値l make it worth your while. " };
-            }
-            else if (!givenLocket)
-            {
+                if (widowCount == 0)
+                {
+                    lines = new[] { "You look like you know what a lady wants. I知 desperate to expand my Jewelry collection, and would love a new vintage centerpiece.", "If you find one for me, I promise I値l make it worth your while. " };
+                }
                 if (inv.FindItem("Locket"))
                 {
                     lines = new[] { "Oh my! This is perfect!", "I knew you had a good eye when I saw you, now for that reward�" };
                     givenLocket = true;
                     Item yarn = items[((int)ItemsEnum.YARN)];
                     inv.AddItem(yarn);
+                    widowCount = 0;
                 }
                 else if (inv.FindItem("Cheese"))
                 {
@@ -199,15 +265,44 @@ public class Dialogue : MonoBehaviour
                     givenLocket = true;
                     Item yarn = items[((int)ItemsEnum.YARN)];
                     inv.AddItem(yarn);
+                    widowCount = 0;
                 }
                 else
                 {
                     lines = new[] { "Take your time darling, I値l be waiting." };
                 }
             }
+            //Item 2 - Perfume
             else if (givenLocket)
             {
-
+                if (widowCount == 0)
+                {
+                    //Ask for item
+                    lines = new[] { "" };
+                }
+                if (inv.FindItem("Perfume"))
+                {
+                    //Good item dialogue
+                    //If you want her to give an item just copy
+                    //Item yarn = items[((int)ItemsEnum.YARN)];
+                    //inv.AddItem(yarn);
+                    //but change yarn to whatever item it is
+                    lines = new[] { "" };
+                    givenPerfume = true;
+                }
+                //Can change
+                else if (inv.FindItem("Cheese"))
+                {
+                    //Alt item dialogue
+                    //Change find item call to whatever the neutral item should be
+                    //Also do the above code for giving an item
+                    lines = new[] { "" };
+                    givenLocket = true;
+                }
+                else
+                {
+                    lines = new[] { "Take your time darling, I値l be waiting." };
+                }
             }
             widowCount++;
             nameLabel.text = "Widowna";
