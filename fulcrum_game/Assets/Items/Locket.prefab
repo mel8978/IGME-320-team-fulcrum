@@ -116,7 +116,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Locket
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: 826347422325253506, guid: d600f61efdae3de48a8d32bdac26b86c, type: 3}
   itemDescription: A very sentimental locket. It means something important to someone in this market.
   itemLayer:
     serializedVersion: 2

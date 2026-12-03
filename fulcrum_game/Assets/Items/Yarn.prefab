@@ -94,7 +94,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Ball of Silk
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: 8131329255129065103, guid: 358e5c8b260ee7047a994c8f58001bc1, type: 3}
   itemDescription: Some of the best made silk in the kingdom. It's super durable, incredibly stretchy, and has a variety of different uses.
   itemLayer:
     serializedVersion: 2
