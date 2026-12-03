@@ -84,6 +84,21 @@ public class InventoryManager : MonoBehaviour
         }
     }
 
+    public void AddItem(Item item)
+    {
+        Debug.Log("InventoryManager.AddItem");
+
+        for (int i = 0; i < itemSlots.Length; i++)
+        {
+            if (itemSlots[i].isFull == false)
+            {
+                itemSlots[i].AddItem(item.ItemName, item.Quantity, item.Sprite, item.ItemDescription);
+                Debug.Log("item added");
+                return;
+            }
+        }
+    }
+
     public bool FindItem(string name)
     {
         Debug.Log("Find item called");
