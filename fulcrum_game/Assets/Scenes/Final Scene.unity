@@ -9336,7 +9336,14 @@ MonoBehaviour:
   textComponent: {fileID: 903379547}
   nameLabel: {fileID: 694116931}
   lines: []
-  items: []
+  items:
+  - {fileID: 7244278037453386293, guid: e16f17b4642c0a543898402e14999a41, type: 3}
+  - {fileID: 3512633269134468367, guid: fe59b23b0d900584ea6c27e534dafebb, type: 3}
+  - {fileID: 8139620146001110212, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+  - {fileID: 5808339394707647661, guid: 3796af6b18ee61046a8c7e5ada7523a4, type: 3}
+  - {fileID: 8361091161261876844, guid: a5b34bb0b48887f479a3df731befc541, type: 3}
+  - {fileID: 9126831038123667989, guid: 691de9ba5c3de0547b65931801da3d62, type: 3}
+  - {fileID: 1024168591075637996, guid: c5b255babb8e85b48936a0780480eaa8, type: 3}
   textSpeed: 0.05
   demoOver: 0
   itemScript: {fileID: 1939982713}
