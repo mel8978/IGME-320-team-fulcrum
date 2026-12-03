@@ -82,7 +82,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Glass Bottle
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: -6084878351830363706, guid: e22da4da0bcfd954197524ef3ee898e6, type: 3}
   itemDescription: An empty bottle. Yes, there is nothing in here. No, we are not lying to you. It can be used to hold liquids, fairies, or ships.
   itemLayer:
     serializedVersion: 2

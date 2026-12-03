@@ -105,7 +105,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Hammer
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: 8679730968269874822, guid: a7ab16a2d843ccc49a06ca6f2baa05ea, type: 3}
   itemDescription: A nice trusty hammer. You can hit things with it, but maybe don't go swinging it around at anyone in the market.
   itemLayer:
     serializedVersion: 2

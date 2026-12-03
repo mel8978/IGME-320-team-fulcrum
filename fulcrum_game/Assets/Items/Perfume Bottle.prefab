@@ -140,7 +140,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Perfume
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: 7060515804364117499, guid: 3c0cd0d785b07374bbeb63f24880a681, type: 3}
   itemDescription: A lovely bottle of perfume. The scent seems to remind you of purple flowers and honey. Maybe it's someone's favorite?
   itemLayer:
     serializedVersion: 2

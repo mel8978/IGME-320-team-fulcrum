@@ -954,7 +954,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Dried Herbs
   quantity: 1
-  sprite: {fileID: 0}
+  sprite: {fileID: -9024886360068874948, guid: 65ca7c30b1e7aa948acc30c665969d60, type: 3}
   itemDescription: Some freshly dried herbs. Can be used for medice or for cooking, whatever strikes your fancy!
   itemLayer:
     serializedVersion: 2
