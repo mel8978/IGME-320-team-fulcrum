@@ -5,6 +5,18 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
+
+enum ItemsEnum
+{
+    CLOTH = 0,
+    BASIL = 1,
+    GOGGLES = 2,
+    TOOLS = 3,
+    LOCKET = 4,
+    YARN = 5,
+    CHEESE = 6,
+}
+
 public class Dialogue : MonoBehaviour
 {
     [SerializeField]
@@ -14,15 +26,26 @@ public class Dialogue : MonoBehaviour
     [SerializeField]
     string[] lines;
     [SerializeField]
+    Item[] items;
+    [SerializeField]
     float textSpeed;
     
     public bool demoOver; // for tracking demo progress
 
     string characterTag;
+    
     int brunCount;
-    int ryderCount;
-    bool givenCheese = false;
+    bool givenCloth = false;
+    bool givenHerb = false;
 
+    int ryderCount;
+    bool givenGoggles = false;
+    bool givenHammer = false;
+
+    int widowCount;
+    bool givenPerfume = false;
+    bool givenYarn = false;
+    
     [SerializeField]
     PickUpItem itemScript;
     [SerializeField]
@@ -41,6 +64,7 @@ public class Dialogue : MonoBehaviour
         demoOver = false;
         brunCount = 0;
         ryderCount = 0;
+        widowCount = 0;
         gameObject.SetActive(false);
     }
 
@@ -89,33 +113,45 @@ public class Dialogue : MonoBehaviour
 
         if (characterTag == "Brunhilde")
         {
-            if(inv.FindItem("Cheese") && !givenCheese)
+            if(brunCount == 0)
             {
-                lines = new[] { "Woah, thanks for the Cheese!" };
-                givenCheese = true;
-                demoOver = true;
+                lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of something for my tent!", "Perhaps someone around here has what I need, if you could find it." };
             }
-            else if(givenCheese)
+            else if (!givenCloth)
+            {
+                if(inv.FindItem("Red Cloth"))
+                {
+                    lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a pretty locket.</i>" };
+                    givenCloth = true;
+                    demoOver = true;
+                    Item locket = items[((int)ItemsEnum.LOCKET)];
+                    inv.AddItem(locket);
+                }
+                else if(inv.FindItem("Cheese"))
+                {
+                    lines = new[] { "Hmm... This'll do, I guess.", "Remind me not to ask you for anything though.", "<i>This does not help Brunhilde in any way, but she thinks it is cool.</i>", "You can have this, I guess.", "<i>Brunhilde gives you a pretty (cheap) locket. It seems she just wants to get back to her work.</i>" };
+                    givenCloth = true;
+                    Item locket = items[((int)ItemsEnum.LOCKET)];
+                    inv.AddItem(locket);
+                }
+                else
+                {
+                    lines = new[] { "Wow! This is...", "Not what I asked for? I don't need this man, you can take it back.", "<i>Brunhilde seems extremely confused.</i>" };
+                }
+                
+            }
+            else if (givenCloth)
             {
                 lines = new[] { "Thanks again for the cheese!" };
             }
-            else if(brunCount >= 1 && !givenCheese)
-            {
-                lines = new[] { "Um.. I don't think this is cheese?", "Please let me know if you find cheese!" };
-            }
-            else
-            {
-                lines = new[] { "Hi, could you find me some cheese?", "I'll be waiting! " };
-            }
             nameLabel.text = "Brunhilde";
             brunCount++;
-
         }
         else if (characterTag == "DragonRider")
         {
             if(ryderCount == 0)
             {
-                lines = new[] { "Yo, I'm a Ryder the Dragon!", "Don't feel like talking to you right now!" };
+                lines = new[] { "Yo, I'm Ryder the Dragon!", "Don't feel like talking to you right now!" };
             }
             else
             {
@@ -123,6 +159,11 @@ public class Dialogue : MonoBehaviour
             }
             ryderCount++;
             nameLabel.text = "Ryder(Dragon)";
+        }
+        else if (characterTag == "Widowna")
+        {
+            widowCount++;
+            nameLabel.text = "Widowna";
         }
 
         gameObject.SetActive(true);

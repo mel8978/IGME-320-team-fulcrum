@@ -19,6 +19,11 @@ public class Item : MonoBehaviour
     [SerializeField]
     Camera thisCamera;
 
+    public string ItemName { get => itemName; }
+    public int Quantity { get => quantity; }
+    public Sprite Sprite { get => sprite; set => sprite = value; }
+    public string ItemDescription { get => itemDescription; set => itemDescription = value; }
+
     private InventoryManager inventoryManager;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -38,7 +43,7 @@ public class Item : MonoBehaviour
             {
                 Debug.Log("Hit Item");
                 GameObject obj = hit.collider.gameObject;
-                inventoryManager.AddItem(itemName, 1, sprite, itemDescription);
+                inventoryManager.AddItem(itemName, 1, Sprite, ItemDescription);
                 obj.SetActive(false);
             }
         }
