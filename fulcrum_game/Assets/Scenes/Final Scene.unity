@@ -6715,7 +6715,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4128262493238345013, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 4.302906
+      value: -2.002
       objectReference: {fileID: 0}
     - target: {fileID: 4128262493238345013, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_LocalPosition.y
@@ -6723,7 +6723,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4128262493238345013, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.8276017
+      value: 16.238
       objectReference: {fileID: 0}
     - target: {fileID: 4128262493238345013, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_LocalRotation.w
@@ -9584,7 +9584,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1048164195723885686, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.38
+      value: 2.868
       objectReference: {fileID: 0}
     - target: {fileID: 1048164195723885686, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
       propertyPath: m_LocalPosition.y
@@ -9592,7 +9592,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1048164195723885686, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 14.746
+      value: -3.32
       objectReference: {fileID: 0}
     - target: {fileID: 1048164195723885686, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -10956,7 +10956,7 @@ PrefabInstance:
       objectReference: {fileID: 2087281055}
     - target: {fileID: 146102650972258914, guid: fc49806b3f0ca084b9f360bfd8b27f3b, type: 3}
       propertyPath: thisItemSelected
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 146102650972258914, guid: fc49806b3f0ca084b9f360bfd8b27f3b, type: 3}
       propertyPath: ItemDescriptionText

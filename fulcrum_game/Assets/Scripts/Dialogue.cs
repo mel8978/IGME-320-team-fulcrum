@@ -121,7 +121,6 @@ public class Dialogue : MonoBehaviour
                 StartDialogue();
             }
         }
-
     }
 
     void StartDialogue()
@@ -139,8 +138,9 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of some glass! I don't have enough to make an order for my client.", "Look, I dunno if you'll find anything, but could ya let me know if you find some glass?" };
                 }
-                if (inv.FindItem("Glass Bottle"))
+                else if (inv.FindItem("Glass Bottle"))
                 {
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a bundle of cloth.</i>" };
                     brunCount = 0;
                     brunTrades++;
@@ -150,6 +150,7 @@ public class Dialogue : MonoBehaviour
                 }
                 else if (inv.FindItem("Goggles"))
                 {
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Hmm... This'll do, I guess.", "Look, I'll give ya props for even finding these. No clue where you stumbled on 'em.", "<i>Brunhilde frowns to herself. She'll have to give her client something a bit smaller than expected.</i>", "Here, take this for your troubles.", "<i>Brunhilde hands you some yarn, then turns back to her work.</i>" };
                     brunCount = 0;
                     brunTrades++;
@@ -166,6 +167,7 @@ public class Dialogue : MonoBehaviour
                 else
                 {
                     Debug.Log("error 1");
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Shocked;
                     lines = new[] { "Wow! This is...", "I'll level with you, I've got no clue what to do with this.", "Here, you can take it back.", "<i>Brunhilde seems extremely confused.</i>" };
                 }
                 
@@ -181,6 +183,7 @@ public class Dialogue : MonoBehaviour
                 if (inv.FindItem("Locket"))
                 {
                     //use <i></i> to italicize text - describe item given by character
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Hey, that's just what I needed!", "The silver in here should be perfect for fighting of demons. Think I heard something like that, anyways.", "Thanks for everything. Feel free to stop by here anythime.", "<i>Brunhilde gives you a warm smile. You've made a special connection today.</i>" };
                     brunCount = 0;
                     demoOver = true;
@@ -188,6 +191,7 @@ public class Dialogue : MonoBehaviour
                 else if (inv.FindItem("Spoon"))
                 {
                     //Only half satisfied - neutral trade
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Nice! That's a good amount of metal, right there.", "Not sure how it'll ward demons though... eh, I'm sure I can think of a lie.", "Thanls again!", "<i>Brunhilde waves, before once again turning back to her work. You want to stick around, but you'd rather not break her focus.</i>" };
                     brunCount = 0;
                     demoOver = true;
@@ -201,6 +205,7 @@ public class Dialogue : MonoBehaviour
                 }
                 else
                 {
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Shocked;
                     lines = new[] { "Wow! This is...", "I'll level with you, I've got no clue what to do with this.", "Here, you can take it back.", "<i>Brunhilde seems extremely confused.</i>" };
                 }
             }
@@ -219,6 +224,7 @@ public class Dialogue : MonoBehaviour
                 }
                 if (inv.FindItem("Goggles"))
                 {
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Sweet! This is what I'm talkin' about.", "Yo, how did you know these goggles would totally fit my style??", "Hey, you scratch my back, I scratch yours.", "I found this thing on the ground. Seems like it could be useful to the right person.", "<i>Ryder hands you a locket.</i>" };
                     ryderTrades++;
                     Item locket = items[((int)ItemsEnum.LOCKET)];
@@ -229,6 +235,7 @@ public class Dialogue : MonoBehaviour
                 //Can change
                 else if (inv.FindItem("Bottle"))
                 {
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Shocked;
                     lines = new[] { "What's this?", "Wait, hold up. I think I see what you were thinking.", "Yeahh, the gears are turning. This bottle totally works as a lens! It could be a telescope or somethig.", "It's a bit ugly though.", "Whatever. I appreciate the thought. Here, take this spoon I found as thanks.", "<i>Ryder drops a spoon in your hands.</i>" };
                     ryderTrades++;
                     Item spoon = items[((int)ItemsEnum.SPOON)];
@@ -243,6 +250,7 @@ public class Dialogue : MonoBehaviour
                 }
                 else
                 {
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Huh!? Don't waste my time with that." };
                 }
             }
@@ -255,6 +263,7 @@ public class Dialogue : MonoBehaviour
                 }
                 if (inv.FindItem("Red Cloth"))
                 {
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Yes!!", "See, this is why we make such a good team. I'm the ideas guy, and you're the one who gets the job done.", "I can't thank you enough, seriously. Can't have the fans seeing me all cold and chilly.", "Actually, you know what? I should treat you to lunch sometime. I gotta spend more time with cool people like you.", "Trust me, when you get this famous, chill people are rare.", "<i>Ryder gives you a grin and a shrug. Looks like you might be part of this celebrity's inner circle.</i>" };
                     inv.UseItem("Red Cloth");
                     ryderCount = 0;
@@ -275,6 +284,7 @@ public class Dialogue : MonoBehaviour
                 }
                 else
                 {
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Huh!? Don't waste my time with that." };
                 }
             }
@@ -293,12 +303,14 @@ public class Dialogue : MonoBehaviour
                 }
                 else if (inv.FindItem("Locket"))
                 {
+                    widSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Oh my! This is perfect!", "I knew you had a good eye when I saw you. I'm ever so grateful.", "<i>Widowna smiles at you with a sparkle in her eyes.</i>" };
                     widowCount = 0;
                     demoOver = true;
                 }
                 else if (inv.FindItem("Red Cloth"))
                 {
+                    widSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "This is certainly eye-catching.", "I'm rather fond of the pattern, but my seamstress will have to get to work making something werable out of this.", "Oh! Don't take that the wrong way. I'm truly thankful you found this for me.", "<i>Widowna nods politely. You get the impression it's time to leave her tent.</i>" };
                     widowCount = 0;
                     demoOver = true;
@@ -341,6 +353,18 @@ public class Dialogue : MonoBehaviour
         }
         else
         {
+            switch (characterTag)
+            {
+                case "Brunhilde":
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Default;
+                    break;
+                case "DragonRider":
+                    ryderSprite.currentEmotion = CharacterSprite.Emotion.Default;
+                    break;
+                case "Widowna":
+                    widSprite.currentEmotion = CharacterSprite.Emotion.Default;
+                    break;
+            }
             PopupMenu.openMenus--;
             gameObject.SetActive(false);
         }
