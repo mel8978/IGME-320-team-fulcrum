@@ -70,16 +70,12 @@ public class InventoryManager : MonoBehaviour
                 itemSOs[i].UseItem();
             }    
         } */
-        ItemSlot itemToDelete;
         for (int i = 0; i < itemSlots.Length; i++)
         {
-            if (itemSlots[i].itemName == itemName)
+            if (itemSlots[i].isFull && itemSlots[i].itemName == itemName && itemSlots[i].thisItemSelected)
             {
-                itemToDelete = itemSlots[i];
-                itemToDelete.name = "";
-                itemToDelete.itemDescription = "";
-                itemToDelete.itemSprite = null;
-                itemToDelete.isFull = false;
+                itemSlots[i].ClearSlot();
+                return;
             }
         }
     }

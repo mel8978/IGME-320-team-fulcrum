@@ -78,4 +78,23 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
     {
 
     }
+
+    /// <summary>
+    /// Empties this slot's data and resets its UI.
+    /// </summary>
+    public void ClearSlot()
+    {
+        itemName = "";
+        quantity = 0;
+        itemSprite = null;
+        itemDescription = "";
+        isFull = false;
+
+        itemImage.sprite = emptySprite;
+        thisItemSelected = false;
+        selectedShader.SetActive(false);
+        ItemNameText.text = "";
+        ItemDescriptionText.text = "";
+        ItemDescriptionImage.sprite = emptySprite;
+    }
 }

@@ -156,6 +156,7 @@ public class Dialogue : MonoBehaviour
                     brunTrades++;
                     Debug.Log(brunTrades);
                     Item yarn = items[((int)ItemsEnum.YARN)];
+                    inv.UseItem("Goggles");
                     inv.AddItem(yarn);
                 }
                 else if (inv.FindItem("") || inv.FindItem("Locket"))
@@ -185,6 +186,7 @@ public class Dialogue : MonoBehaviour
                     //use <i></i> to italicize text - describe item given by character
                     brunSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Hey, that's just what I needed!", "The silver in here should be perfect for fighting of demons. Think I heard something like that, anyways.", "Thanks for everything. Feel free to stop by here anythime.", "<i>Brunhilde gives you a warm smile. You've made a special connection today.</i>" };
+                    inv.UseItem("Locket");
                     brunCount = 0;
                     demoOver = true;
                 }
@@ -193,6 +195,7 @@ public class Dialogue : MonoBehaviour
                     //Only half satisfied - neutral trade
                     brunSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Nice! That's a good amount of metal, right there.", "Not sure how it'll ward demons though... eh, I'm sure I can think of a lie.", "Thanls again!", "<i>Brunhilde waves, before once again turning back to her work. You want to stick around, but you'd rather not break her focus.</i>" };
+                    inv.UseItem("Spoon");
                     brunCount = 0;
                     demoOver = true;
                 }
@@ -305,6 +308,7 @@ public class Dialogue : MonoBehaviour
                 {
                     widSprite.currentEmotion = CharacterSprite.Emotion.Happy;
                     lines = new[] { "Oh my! This is perfect!", "I knew you had a good eye when I saw you. I'm ever so grateful.", "<i>Widowna smiles at you with a sparkle in her eyes.</i>" };
+                    inv.UseItem("Locket");
                     widowCount = 0;
                     demoOver = true;
                 }
@@ -312,6 +316,7 @@ public class Dialogue : MonoBehaviour
                 {
                     widSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "This is certainly eye-catching.", "I'm rather fond of the pattern, but my seamstress will have to get to work making something werable out of this.", "Oh! Don't take that the wrong way. I'm truly thankful you found this for me.", "<i>Widowna nods politely. You get the impression it's time to leave her tent.</i>" };
+                    inv.UseItem("Red Cloth");
                     widowCount = 0;
                     demoOver = true;
                 }
