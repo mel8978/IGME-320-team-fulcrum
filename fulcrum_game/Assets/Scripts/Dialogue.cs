@@ -77,6 +77,11 @@ public class Dialogue : MonoBehaviour
         Ray raycast = playerCamera.ScreenPointToRay(Mouse.current.position.value);
         RaycastHit hit;
 
+        if (inv.InventoryMenu.activeSelf)
+        {
+            return;
+        }
+
         if (context.performed && Physics.Raycast(raycast, out hit, 20, npcLayer))
         {
             if(gameObject.activeSelf)
