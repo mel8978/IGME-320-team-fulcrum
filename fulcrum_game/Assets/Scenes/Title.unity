@@ -178,8 +178,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Quit to Desktop
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
-  m_sharedMaterial: {fileID: -6454661227424778356, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
+  m_sharedMaterial: {fileID: 7528484186763736595, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -209,7 +209,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -851,7 +851,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 50c1a1044da98974a8f1a1362ab82179, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  gameSceneName: Sprint 5 Build
+  gameSceneName: Final Scene
 --- !u!1 &817231516
 GameObject:
   m_ObjectHideFlags: 0
@@ -911,8 +911,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Bewilder
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
-  m_sharedMaterial: {fileID: -6454661227424778356, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
+  m_sharedMaterial: {fileID: 6575159602302841983, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1185,8 +1185,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Barter
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
-  m_sharedMaterial: {fileID: -6454661227424778356, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
+  m_sharedMaterial: {fileID: 6575159602302841983, guid: 4554b16d67f784a45ad7402c08f40623, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1476,8 +1476,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Start Game
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
-  m_sharedMaterial: {fileID: -6454661227424778356, guid: 112a8f99714ec55459e19b4220d792a4, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
+  m_sharedMaterial: {fileID: 7528484186763736595, guid: fd038b6798ee868408a025a86aecf9d7, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1507,7 +1507,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
