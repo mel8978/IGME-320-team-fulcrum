@@ -128,7 +128,7 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of some glass! I don't have enough to make an order for my client.", "Look, I dunno if you'll find anything, but could ya let me know if you find some glass?" };
                 }
-                else if (inv.FindItem("Glass Bottle"))
+                if (inv.FindItem("Glass Bottle"))
                 {
                     lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a bundle of cloth.</i>" };
                     brunCount = 0;
@@ -146,10 +146,11 @@ public class Dialogue : MonoBehaviour
                     Item yarn = items[((int)ItemsEnum.YARN)];
                     inv.AddItem(yarn);
                 }
-                else if (inv.FindItem(""))
+                else if (inv.FindItem("") || inv.FindItem("Locket"))
                 {
                     // do nothing and it will play the same thing as 0
                     Debug.Log("nothing found 1");
+                    lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of some glass! I don't have enough to make an order for my client.", "Look, I dunno if you'll find anything, but could ya let me know if you find some glass?" };
                 }
                 else
                 {
@@ -224,7 +225,7 @@ public class Dialogue : MonoBehaviour
                     inv.AddItem(spoon);
                     ryderCount = 0;
                 }
-                else if (inv.FindItem(""))
+                else if (inv.FindItem("") || inv.FindItem("Red Cloth"))
                 {
                     // do nothing and it will play the same thing as 0
                     lines = new[] { "Yo, I'm Ryder. Ryder the Dragon.", "But that awestruck look on your face tells me you already knew that.", "Don't worry, I get that a lot. I'm used to it. No big.", "But look, even a guy like me has problems... I've been having trouble seeing while piloting lately.", "Really wish I had something to help me. Oh well." };
