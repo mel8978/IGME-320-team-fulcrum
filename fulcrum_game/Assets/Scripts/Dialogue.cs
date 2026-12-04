@@ -292,6 +292,10 @@ public class Dialogue : MonoBehaviour
                     widowCount = 0;
                     demoOver = true;
                 }
+                else if (inv.FindItem(""))
+                {
+                    lines = new[] { "You look like you know what a lady wants. I’m desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
+                }
                 else
                 {
                     lines = new[] { "Take your time darling, I’ll be waiting." };
