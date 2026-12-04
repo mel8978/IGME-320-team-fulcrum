@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.TextCore.Text;
 
 
 enum ItemsEnum
@@ -32,6 +33,10 @@ public class Dialogue : MonoBehaviour
     Item[] items;
     [SerializeField]
     float textSpeed;
+
+    public CharacterSprite brunSprite;
+    public CharacterSprite ryderSprite;
+    public CharacterSprite widSprite;
     
     public bool demoOver; // for tracking demo progress
 
@@ -102,6 +107,10 @@ public class Dialogue : MonoBehaviour
                 else if(hit.collider.gameObject.tag == "DragonRider")
                 {
                     characterTag = "DragonRider";
+                }
+                else if(hit.collider.gameObject.tag == "Widowna")
+                {
+                    characterTag = "Widowna";
                 }
                 StartDialogue();
             }

@@ -1,11 +1,12 @@
 using UnityEngine;
-using static LookAtCamera;
+using DG.Tweening;
 
-public class LookAtCamera : MonoBehaviour
+public class CharacterSprite : MonoBehaviour
 {
     public enum Emotion { Default, Shocked, Annoyed, Happy}
 
     public Emotion currentEmotion;
+    private Emotion prevEmotion = Emotion.Default;
 
     public Sprite defaultSprite;
     public Sprite shockedSprite;
@@ -29,24 +30,29 @@ public class LookAtCamera : MonoBehaviour
         Vector3 lookAtPos = cameraTransform.position;
         lookAtPos.y = transform.position.y;
         transform.LookAt(lookAtPos);
-
-        switch (currentEmotion)
+        if(currentEmotion != prevEmotion)
         {
-            case Emotion.Default:
-                spriteRenderer.sprite = defaultSprite;
-                break;
+            switch (currentEmotion)
+            {
+                case Emotion.Default:
+                    spriteRenderer.sprite = defaultSprite;
+                    break;
 
-            case Emotion.Shocked:
-                spriteRenderer.sprite = shockedSprite;
-                break;
+                case Emotion.Shocked:
+                    spriteRenderer.sprite = shockedSprite;
+                    break;
 
-            case Emotion.Annoyed:
-                spriteRenderer.sprite = annoyedSprite;
-                break;
+                case Emotion.Annoyed:
+                    spriteRenderer.sprite = annoyedSprite;
+                    break;
 
-            case Emotion.Happy:
-                spriteRenderer.sprite = happySprite;
-                break;
+                case Emotion.Happy:
+                    spriteRenderer.sprite = happySprite;
+                    break;
+            }
+            transform.DOPunchPosition(Vector3.up * 0.5f, 0.3f, 1, 0);
         }
+
+        prevEmotion = currentEmotion;
     }
 }
