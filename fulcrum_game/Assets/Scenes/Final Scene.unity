@@ -5946,9 +5946,61 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 417018810320263994, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 718298688541401037, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1464578390537105481, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1922762267481552630, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1972729643013813841, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2285274285173359222, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2819418205501082370, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2838409871482134368, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2845424303058647287, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3096511575252546500, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3704957117364438883, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 3831776129179052302, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
       propertyPath: m_Name
       value: Goggles2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831776129179052302, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3831776129179052302, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 4496532769320055732, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
       propertyPath: m_LocalPosition.x
@@ -5990,6 +6042,54 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4886381270639169616, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5006218932763537295, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5157308146869848752, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5885666065270847599, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6054950612559958853, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6361892727803947360, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6707240973499925478, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6886632460281345692, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6888968645492911217, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7789051925682361930, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7813349286966806005, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7871485484332973622, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 8139620146001110212, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
       propertyPath: thisCamera
       value: 
@@ -5997,6 +6097,14 @@ PrefabInstance:
     - target: {fileID: 8139620146001110212, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
       propertyPath: itemDescription
       value: Some nice protective goggles. The lenses are made of glass so they really work. It will make the wearer look a little dorky but that shouldn't get in the way of SCIENCE. Or maybe some flying.
+      objectReference: {fileID: 0}
+    - target: {fileID: 8277106635876764926, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8913983171549186967, guid: 739cdc3b98c76df4f85de2a894f57e44, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -6477,6 +6585,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1084092445402401475, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 1260014920193048262, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: thisCamera
       value: 
@@ -6488,6 +6600,14 @@ PrefabInstance:
     - target: {fileID: 3603258423048300431, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_Name
       value: Glass Bottle
+      objectReference: {fileID: 0}
+    - target: {fileID: 3603258423048300431, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3603258423048300431, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
+      propertyPath: m_TagString
+      value: Untagged
       objectReference: {fileID: 0}
     - target: {fileID: 4128262493238345013, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
       propertyPath: m_LocalPosition.x
