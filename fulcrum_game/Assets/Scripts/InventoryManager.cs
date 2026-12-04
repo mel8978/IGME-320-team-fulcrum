@@ -62,12 +62,25 @@ public class InventoryManager : MonoBehaviour
 
     public void UseItem(string itemName)
     {
+        /*
         for (int i = 0; i < itemSOs.Length; i++)
         {
             if (itemSOs[i].itemName == itemName)
             {
                 itemSOs[i].UseItem();
             }    
+        } */
+        ItemSlot itemToDelete;
+        for (int i = 0; i < itemSlots.Length; i++)
+        {
+            if (itemSlots[i].itemName == itemName)
+            {
+                itemToDelete = itemSlots[i];
+                itemToDelete.name = "";
+                itemToDelete.itemDescription = "";
+                itemToDelete.itemSprite = null;
+                itemToDelete.isFull = false;
+            }
         }
     }
 

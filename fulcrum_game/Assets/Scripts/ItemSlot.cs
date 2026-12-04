@@ -63,9 +63,6 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
 
     public void OnLeftClick()
     {
-        // use item on double click
-        if (thisItemSelected)
-            inventoryManager.UseItem(itemName);
 
         inventoryManager.DeselectAllSlots();
         selectedShader.SetActive(true);
