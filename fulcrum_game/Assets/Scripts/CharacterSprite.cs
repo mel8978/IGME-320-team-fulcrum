@@ -50,7 +50,7 @@ public class CharacterSprite : MonoBehaviour
                     spriteRenderer.sprite = happySprite;
                     break;
             }
-            transform.DOPunchPosition(Vector3.up * 0.5f, 0.3f, 1, 0);
+            transform.DOPunchPosition(Vector3.up, 0.5f, 1, 0);
         }
 
         prevEmotion = currentEmotion;

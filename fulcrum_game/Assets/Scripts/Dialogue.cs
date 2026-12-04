@@ -5,6 +5,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.TextCore.Text;
+using DG.Tweening;
 
 
 enum ItemsEnum
@@ -142,6 +143,7 @@ public class Dialogue : MonoBehaviour
                 }
                 else if(inv.FindItem("Cheese"))
                 {
+                    brunSprite.currentEmotion = CharacterSprite.Emotion.Annoyed;
                     lines = new[] { "Hmm... This'll do, I guess.", "Remind me not to ask you for anything though.", "<i>This does not help Brunhilde in any way, but she thinks it is cool.</i>", "You can have this, I guess.", "<i>Brunhilde gives you a pretty (cheap) locket. It seems she just wants to get back to her work.</i>" };
                     givenCloth = true;
                     Item locket = items[((int)ItemsEnum.LOCKET)];
