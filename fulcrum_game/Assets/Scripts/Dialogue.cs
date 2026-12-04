@@ -4,6 +4,8 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using UnityEngine.TextCore.Text;
+using DG.Tweening;
 
 
 enum ItemsEnum
@@ -32,6 +34,10 @@ public class Dialogue : MonoBehaviour
     Item[] items;
     [SerializeField]
     float textSpeed;
+
+    public CharacterSprite brunSprite;
+    public CharacterSprite ryderSprite;
+    public CharacterSprite widSprite;
     
     public bool demoOver; // for tracking demo progress
 
@@ -283,7 +289,7 @@ public class Dialogue : MonoBehaviour
                 Debug.Log(widowCount);
                 if (widowCount == 0)
                 {
-                    lines = new[] { "You look like you know what a lady wants. I知 desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
+                    lines = new[] { "You look like you know what a lady wants. Iﾂ知 desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
                 }
                 else if (inv.FindItem("Locket"))
                 {
@@ -299,11 +305,11 @@ public class Dialogue : MonoBehaviour
                 }
                 else if (inv.FindItem(""))
                 {
-                    lines = new[] { "You look like you know what a lady wants. I知 desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
+                    lines = new[] { "You look like you know what a lady wants. Iﾂ知 desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
                 }
                 else
                 {
-                    lines = new[] { "Take your time darling, I値l be waiting." };
+                    lines = new[] { "Take your time darling, Iﾂ値l be waiting." };
                 }
             }
             

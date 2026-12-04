@@ -9767,6 +9767,9 @@ MonoBehaviour:
   - {fileID: 2461061330323397359, guid: 2a3dce0a614e2764e90d595e6d1a4395, type: 3}
   - {fileID: 1260014920193048262, guid: 8a194c60c3b2a3f42a78b9e59a88da80, type: 3}
   textSpeed: 0.05
+  brunSprite: {fileID: 1939881457}
+  ryderSprite: {fileID: 1772089927}
+  widSprite: {fileID: 1091667341}
   demoOver: 0
   itemScript: {fileID: 1939982713}
   inv: {fileID: 2087281055}
