@@ -233,13 +233,13 @@ public class Dialogue : MonoBehaviour
                     ryderCount = 0;
                 }
                 //Can change
-                else if (inv.FindItem("Bottle"))
+                else if (inv.FindItem("Glass Bottle"))
                 {
                     ryderSprite.currentEmotion = CharacterSprite.Emotion.Shocked;
                     lines = new[] { "What's this?", "Wait, hold up. I think I see what you were thinking.", "Yeahh, the gears are turning. This bottle totally works as a lens! It could be a telescope or somethig.", "It's a bit ugly though.", "Whatever. I appreciate the thought. Here, take this spoon I found as thanks.", "<i>Ryder drops a spoon in your hands.</i>" };
                     ryderTrades++;
                     Item spoon = items[((int)ItemsEnum.SPOON)];
-                    inv.UseItem("Bottle");
+                    inv.UseItem("Glass Bottle");
                     inv.AddItem(spoon);
                     ryderCount = 0;
                 }
@@ -259,7 +259,7 @@ public class Dialogue : MonoBehaviour
             {
                 if (ryderCount == 0)
                 {
-                    lines = new[] { "Hey, I really appreciate you doing me a solid earlier.", "Honestly, this day would be perfect, but I totally tore a hole in my coat.", "Wish I had something to patch it up here, but all my stuff is back at my place.", "Look, just because I'm a pilot doen't mean I can fly there this instant! I've got responsibilities or whatever here." };
+                    lines = new[] { "Hey, I really appreciate you doing me a solid earlier.", "Honestly, this day would be perfect, but I totally tore a hole in my coat.", "Wish I had something to patch it up here, but all my stuff is back at my place.", "Look, just because I'm a pilot doesn't mean I can fly there this instant! I've got responsibilities or whatever here." };
                 }
                 if (inv.FindItem("Red Cloth"))
                 {
@@ -270,10 +270,10 @@ public class Dialogue : MonoBehaviour
                     demoOver = true;
                 }
                 //Can change
-                else if (inv.FindItem("Yarn"))
+                else if (inv.FindItem("Ball of Silk"))
                 {
                     lines = new[] { "Oh, I bet I could fix something up with that.", "Not my coat though, not enough string. But it's still good to have on hand.", "Hey, thanks for everything you've done for me today. I appreciate it, really.", "<i>Ryder quickly turns away, as if he didn't have the time to stick around.</i>" };
-                    inv.UseItem("Yarn");
+                    inv.UseItem("Ball of Silk");
                     ryderCount = 0;
                     demoOver = true;
                 }
