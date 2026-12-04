@@ -274,11 +274,12 @@ public class Dialogue : MonoBehaviour
             //Item 1 - Locket
             if (widowTrades == 0)
             {
+                Debug.Log(widowCount);
                 if (widowCount == 0)
                 {
                     lines = new[] { "You look like you know what a lady wants. I’m desperate to expand my wardrobe, and would love a new vintage centerpiece.", "Do let me know if you find yourself in posession of such a piece." };
                 }
-                if (inv.FindItem("Locket"))
+                else if (inv.FindItem("Locket"))
                 {
                     lines = new[] { "Oh my! This is perfect!", "I knew you had a good eye when I saw you. I'm ever so grateful.", "<i>Widowna smiles at you with a sparkle in her eyes.</i>" };
                     widowCount = 0;
