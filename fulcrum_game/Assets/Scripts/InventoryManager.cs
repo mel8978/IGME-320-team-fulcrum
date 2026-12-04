@@ -11,6 +11,8 @@ public class InventoryManager : MonoBehaviour
 
     public ItemSlot[] itemSlots;
 
+    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -60,12 +62,25 @@ public class InventoryManager : MonoBehaviour
 
     public void UseItem(string itemName)
     {
+        /*
         for (int i = 0; i < itemSOs.Length; i++)
         {
             if (itemSOs[i].itemName == itemName)
             {
                 itemSOs[i].UseItem();
             }    
+        } */
+        ItemSlot itemToDelete;
+        for (int i = 0; i < itemSlots.Length; i++)
+        {
+            if (itemSlots[i].itemName == itemName)
+            {
+                itemToDelete = itemSlots[i];
+                itemToDelete.name = "";
+                itemToDelete.itemDescription = "";
+                itemToDelete.itemSprite = null;
+                itemToDelete.isFull = false;
+            }
         }
     }
 
@@ -78,7 +93,7 @@ public class InventoryManager : MonoBehaviour
             if (itemSlots[i].isFull == false)
             {
                 itemSlots[i].AddItem(itemName, quantity, itemSprite, itemDescription);
-                Debug.Log("item added");
+                Debug.Log("Item Added " + itemName);
                 return;
             }
         }
@@ -102,9 +117,10 @@ public class InventoryManager : MonoBehaviour
     public bool FindItem(string name)
     {
         Debug.Log("Find item called");
+
         for (int i = 0; i < itemSlots.Length; i++)
         {
-            if (itemSlots[i].itemName == name)
+            if (itemSlots[i].itemName == name && itemSlots[i].thisItemSelected)
             {
                 Debug.Log("Found item");
                 return true;
@@ -120,5 +136,14 @@ public class InventoryManager : MonoBehaviour
             itemSlots[i].selectedShader.SetActive(false);
             itemSlots[i].thisItemSelected = false;
         }
+    }
+    public ItemSlot GetSelectedItem()
+    {
+        foreach (ItemSlot slot in itemSlots)
+        {
+            if (slot.thisItemSelected)
+                return slot;
+        }
+        return null;
     }
 }

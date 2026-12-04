@@ -41,9 +41,17 @@ public class Item : MonoBehaviour
             //transform.position, transform.forward
             if (Physics.Raycast(raycast, out hit, 20, itemLayer))
             {
-                Debug.Log("Hit Item");
                 GameObject obj = hit.collider.gameObject;
-                inventoryManager.AddItem(itemName, 1, Sprite, ItemDescription);
+                Debug.Log("Hit Item " + obj.name);
+                //
+                // For some reason using this item's itemName, Sprite, and ItemDescription gives you
+                // those values from Cheese only.
+                //
+                // So instead we get those values from the raycast hit object itself, which is
+                // always right.
+                //
+                Item targetItem = obj.GetComponent<Item>();
+                inventoryManager.AddItem(targetItem.ItemName, 1, targetItem.Sprite, targetItem.ItemDescription);
                 obj.SetActive(false);
             }
         }

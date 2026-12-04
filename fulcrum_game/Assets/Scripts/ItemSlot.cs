@@ -36,11 +36,12 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
         this.quantity = quantity;
         this.itemSprite = itemSprite;
         this.itemDescription = itemDescription;
+        this.isFull = true;
 
         itemImage.sprite = itemSprite;
 
         // placeholder
-        thisItemSelected = true;
+        //thisItemSelected = true;  // <- this causes a bug!
         ItemNameText.text = itemName;
         ItemDescriptionText.text = itemDescription;
         ItemDescriptionImage.sprite = itemSprite;
@@ -62,9 +63,6 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
 
     public void OnLeftClick()
     {
-        // use item on double click
-        if (thisItemSelected)
-            inventoryManager.UseItem(itemName);
 
         inventoryManager.DeselectAllSlots();
         selectedShader.SetActive(true);
