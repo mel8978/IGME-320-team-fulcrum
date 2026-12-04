@@ -103,6 +103,10 @@ public class Dialogue : MonoBehaviour
                 {
                     characterTag = "DragonRider";
                 }
+                else if (hit.collider.gameObject.tag == "Widowna")
+                {
+                    characterTag = "Widowna";
+                }
                 StartDialogue();
             }
         }
