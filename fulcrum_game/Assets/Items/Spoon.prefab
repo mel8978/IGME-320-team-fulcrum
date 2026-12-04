@@ -104,8 +104,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Item
   itemName: Spoon
   quantity: 1
-  sprite: {fileID: 7060515804364117499, guid: 3c0cd0d785b07374bbeb63f24880a681, type: 3}
-  itemDescription: A simple spoon. What, not everything is special. Sometimes things are just going to be a spoon.
+  sprite: {fileID: -3411414237561161789, guid: aa139c64a4395d547a1a40a5d0dcf0a4, type: 3}
+  itemDescription: A simple metal spoon. What, not everything is special. Sometimes things are just going to be a spoon.
   itemLayer:
     serializedVersion: 2
     m_Bits: 8

@@ -46,10 +46,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967fccc0af7ee004690e15af8e45cb21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  itemName: Red Cloth
+  itemName: Cloth
   quantity: 1
   sprite: {fileID: 7286920609187083944, guid: c9d42e55e0ab4fa469cc4cb152ed854e, type: 3}
-  itemDescription: Some cozy red fabric! Has a variety of different uses and people who may want it.
+  itemDescription: Some cozy red fabric! There's a very nice pattern on one side, and it's very warm. Perfect for making into nice clothing.
   itemLayer:
     serializedVersion: 2
     m_Bits: 8

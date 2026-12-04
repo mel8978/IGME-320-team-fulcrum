@@ -270,10 +270,10 @@ public class Dialogue : MonoBehaviour
                     demoOver = true;
                 }
                 //Can change
-                else if (inv.FindItem("Ball of Silk"))
+                else if (inv.FindItem("Ball of Yarn"))
                 {
                     lines = new[] { "Oh, I bet I could fix something up with that.", "Not my coat though, not enough string. But it's still good to have on hand.", "Hey, thanks for everything you've done for me today. I appreciate it, really.", "<i>Ryder quickly turns away, as if he didn't have the time to stick around.</i>" };
-                    inv.UseItem("Ball of Silk");
+                    inv.UseItem("Ball of Yarn");
                     ryderCount = 0;
                     demoOver = true;
                 }

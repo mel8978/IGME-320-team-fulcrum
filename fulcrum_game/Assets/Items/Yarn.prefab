@@ -92,10 +92,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 967fccc0af7ee004690e15af8e45cb21, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Item
-  itemName: Ball of Silk
+  itemName: Ball of Yarn
   quantity: 1
   sprite: {fileID: 8131329255129065103, guid: 358e5c8b260ee7047a994c8f58001bc1, type: 3}
-  itemDescription: Some of the best made silk in the kingdom. It's super durable, incredibly stretchy, and has a variety of different uses.
+  itemDescription: It's a whole ball of yarn! Who knows what you could make with this...
   itemLayer:
     serializedVersion: 2
     m_Bits: 8
