@@ -9527,6 +9527,10 @@ PrefabInstance:
       value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 2520813485388530314, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2520813485388530314, guid: 867c60220ce7b434c8a72ce839f0e2f3, type: 3}
       propertyPath: m_TagString
       value: Cheese
       objectReference: {fileID: 0}

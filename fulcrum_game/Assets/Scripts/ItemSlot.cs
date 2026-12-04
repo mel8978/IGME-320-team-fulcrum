@@ -36,6 +36,7 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
         this.quantity = quantity;
         this.itemSprite = itemSprite;
         this.itemDescription = itemDescription;
+        this.isFull = true;
 
         itemImage.sprite = itemSprite;
 

@@ -78,7 +78,7 @@ public class InventoryManager : MonoBehaviour
             if (itemSlots[i].isFull == false)
             {
                 itemSlots[i].AddItem(itemName, quantity, itemSprite, itemDescription);
-                Debug.Log("item added");
+                Debug.Log("Item Added " + itemName);
                 return;
             }
         }
