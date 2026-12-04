@@ -9917,9 +9917,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LookAtCamera
   currentEmotion: 0
   defaultSprite: {fileID: -6674868978544099146, guid: a20d67ba58d1bf945881e3915c38eefb, type: 3}
-  shockedSprite: {fileID: 7565924245770835566, guid: 16023ceae79623e42be39ee515c82f72, type: 3}
-  annoyedSprite: {fileID: 8162154881000965675, guid: fb4578c0e770d1a41a9e85e59f007e0f, type: 3}
-  happySprite: {fileID: 2720122040178539006, guid: b23e38d5f3043644187c301a0c9ac132, type: 3}
+  shockedSprite: {fileID: 21300000, guid: 16023ceae79623e42be39ee515c82f72, type: 3}
+  annoyedSprite: {fileID: 21300000, guid: fb4578c0e770d1a41a9e85e59f007e0f, type: 3}
+  happySprite: {fileID: 21300000, guid: b23e38d5f3043644187c301a0c9ac132, type: 3}
   cameraTransform: {fileID: 0}
 --- !u!212 &1939881458
 SpriteRenderer:
