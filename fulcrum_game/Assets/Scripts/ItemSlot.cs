@@ -41,7 +41,7 @@ public class ItemSlot : MonoBehaviour, IPointerClickHandler
         itemImage.sprite = itemSprite;
 
         // placeholder
-        thisItemSelected = true;
+        //thisItemSelected = true;  // <- this causes a bug!
         ItemNameText.text = itemName;
         ItemDescriptionText.text = itemDescription;
         ItemDescriptionImage.sprite = itemSprite;

@@ -11,6 +11,8 @@ public class InventoryManager : MonoBehaviour
 
     public ItemSlot[] itemSlots;
 
+    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -120,5 +122,14 @@ public class InventoryManager : MonoBehaviour
             itemSlots[i].selectedShader.SetActive(false);
             itemSlots[i].thisItemSelected = false;
         }
+    }
+    public ItemSlot GetSelectedItem()
+    {
+        foreach (ItemSlot slot in itemSlots)
+        {
+            if (slot.thisItemSelected)
+                return slot;
+        }
+        return null;
     }
 }
