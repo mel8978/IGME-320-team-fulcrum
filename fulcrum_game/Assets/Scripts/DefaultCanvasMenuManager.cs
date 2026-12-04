@@ -63,12 +63,12 @@ public class DefaultCanvasMenuManager : MonoBehaviour
         }
 
         // If the demo is over, close all menus and show the demo end menu.
-        /*
+        
         if (dialogueBox.activeSelf == false && dialogue.demoOver)
         {
             pauseMenu.CloseMenu();
             inventoryMenu.CloseMenu();
             demoEndMenu.OpenMenu();
-        } */
+        } 
     }
 }

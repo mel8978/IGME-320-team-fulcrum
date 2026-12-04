@@ -159,12 +159,14 @@ public class Dialogue : MonoBehaviour
                     //use <i></i> to italicize text - describe item given by character
                     lines = new[] { "Hey, that's just what I needed!", "The silver in here should be perfect for fighting of demons. Think I heard something like that, anyways.", "Thanks for everything. Feel free to stop by here anythime.", "<i>Brunhilde gives you a warm smile. You've made a special connection today.</i>" };
                     brunCount = 0;
+                    demoOver = true;
                 }
                 else if (inv.FindItem("Spoon"))
                 {
                     //Only half satisfied - neutral trade
                     lines = new[] { "Nice! That's a good amount of metal, right there.", "Not sure how it'll ward demons though... eh, I'm sure I can think of a lie.", "Thanls again!", "<i>Brunhilde waves, before once again turning back to her work. You want to stick around, but you'd rather not break her focus.</i>" };
                     brunCount = 0;
+                    demoOver = true;
                 }
                 else
                 {
@@ -217,12 +219,14 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Yes!!", "See, this is why we make such a good team. I'm the ideas guy, and you're the one who gets the job done.", "I can't thank you enough, seriously. Can't have the fans seeing me all cold and chilly.", "Actually, you know what? I should treat you to lunch sometime. I gotta spend more time with cool people like you.", "Trust me, when you get this famous, chill people are rare.", "<i>Ryder gives you a grin and a shrug. Looks like you might be part of this celebrity's inner circle.</i>" };
                     ryderCount = 0;
+                    demoOver = true;
                 }
                 //Can change
                 else if (inv.FindItem("Yarn"))
                 {
                     lines = new[] { "Oh, I bet I could fix something up with that.", "Not my coat though, not enough string. But it's still good to have on hand.", "Hey, thanks for everything you've done for me today. I appreciate it, really.", "<i>Ryder quickly turns away, as if he didn't have the time to stick around.</i>" };
                     ryderCount = 0;
+                    demoOver = true;
                 }
                 else
                 {
@@ -245,11 +249,13 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Oh my! This is perfect!", "I knew you had a good eye when I saw you. I'm ever so grateful.", "<i>Widowna smiles at you with a sparkle in her eyes.</i>" };
                     widowCount = 0;
+                    demoOver = true;
                 }
                 else if (inv.FindItem("Cloth"))
                 {
                     lines = new[] { "This is certainly eye-catching.", "I'm rather fond of the pattern, but my seamstress will have to get to work making something werable out of this.", "Oh! Don't take that the wrong way. I'm truly thankful you found this for me.", "<i>Widowna nods politely. You get the impression it's time to leave her tent.</i>" };
                     widowCount = 0;
+                    demoOver = true;
                 }
                 else
                 {
