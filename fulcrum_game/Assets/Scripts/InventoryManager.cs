@@ -104,9 +104,10 @@ public class InventoryManager : MonoBehaviour
     public bool FindItem(string name)
     {
         Debug.Log("Find item called");
+
         for (int i = 0; i < itemSlots.Length; i++)
         {
-            if (itemSlots[i].itemName == name)
+            if (itemSlots[i].itemName == name && itemSlots[i].thisItemSelected)
             {
                 Debug.Log("Found item");
                 return true;

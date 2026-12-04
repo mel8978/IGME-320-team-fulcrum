@@ -124,7 +124,7 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Hey, could ya help a girl out?", "I am in dire need of some glass! I don't have enough to make an order for my client.", "Look, I dunno if you'll find anything, but could ya let me know if you find some glass?" };
                 }
-                else if (inv.FindItem("Bottle"))
+                else if (inv.FindItem("Glass Bottle"))
                 {
                     lines = new[] { "Yes! This'll do nicely, just the size that I need too!", "You're really helping a girl out.", "Here, take this for your troubles.", "<i>Brunhilde hands you a bundle of cloth.</i>" };
                     brunTrades++;
@@ -136,9 +136,15 @@ public class Dialogue : MonoBehaviour
                 {
                     lines = new[] { "Hmm... This'll do, I guess.", "Look, I'll give ya props for even finding these. No clue where you stumbled on 'em.", "<i>Brunhilde frowns to herself. She'll have to give her client something a bit smaller than expected.</i>", "Here, take this for your troubles.", "<i>Brunhilde hands you some yarn, then turns back to her work.</i>" };
                     brunTrades++;
+                    Debug.Log(brunTrades);
                     Item yarn = items[((int)ItemsEnum.YARN)];
                     inv.AddItem(yarn);
                     brunCount = 0;
+                }
+                else if (inv.FindItem(""))
+                {
+                    // do nothing and it will play the same thing as 0
+                    Debug.Log("nothing found 1");
                 }
                 else
                 {
@@ -167,6 +173,12 @@ public class Dialogue : MonoBehaviour
                     lines = new[] { "Nice! That's a good amount of metal, right there.", "Not sure how it'll ward demons though... eh, I'm sure I can think of a lie.", "Thanls again!", "<i>Brunhilde waves, before once again turning back to her work. You want to stick around, but you'd rather not break her focus.</i>" };
                     brunCount = 0;
                     demoOver = true;
+                }
+                else if (inv.FindItem(""))
+                {
+                    // do nothing and it will play the same thing as 0
+                    lines = new[] { "Hey, I hate to do this, but ya mind if I ask for another favor?", "See, I got another client who wants a sword.", "But not just any sword. I'm talking one that wards demons.", "Not gonna lie... it sounds pretty awesome.", "Anyways, I'm just shy of the metal I need. If you can get some, that would help a ton." };
+
                 }
                 else
                 {
@@ -202,6 +214,10 @@ public class Dialogue : MonoBehaviour
                     Item spoon = items[((int)ItemsEnum.SPOON)];
                     inv.AddItem(spoon);
                     ryderCount = 0;
+                }
+                else if (inv.FindItem(""))
+                {
+                    // do nothing and it will play the same thing as 0
                 }
                 else
                 {
